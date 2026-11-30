@@ -91,6 +91,11 @@
     .btn.primary { background: var(--accent); color: #04201c; }
     .btn.ghost { border: 1px solid var(--line); color: var(--text); }
     .btn:hover { transform: translateY(-2px); }
+    .status { display: inline-flex; align-items: center; gap: 0.6rem; margin-top: 2.2rem; padding: 0.55rem 1rem; border: 1px solid var(--line); border-radius: 999px; background: rgba(22,33,58,0.6); font-size: 0.9rem; color: var(--muted); }
+    [data-theme="light"] .status { background: rgba(255,255,255,0.7); }
+    .status b { color: var(--text); font-weight: 600; }
+    .pulse { width: 9px; height: 9px; border-radius: 50%; background: #28c840; box-shadow: 0 0 0 0 rgba(40,200,64,.6); animation: pulse 2s infinite; flex: none; }
+    @keyframes pulse { 70% { box-shadow: 0 0 0 9px rgba(40,200,64,0); } 100% { box-shadow: 0 0 0 0 rgba(40,200,64,0); } }
 
     /* ---------- Sections ---------- */
     section.block { padding: 6rem 0; }
@@ -214,6 +219,7 @@
         <a href="#projects" class="btn primary">See my projects →</a>
         <a href="#contact" class="btn ghost">Get in touch</a>
       </div>
+      <p class="status"><span class="pulse" aria-hidden="true"></span><span><b>Currently:</b> finishing my M.S. at GWU and open to support engineering, cloud and IT consulting roles</span></p>
     </div>
   </section>
 
